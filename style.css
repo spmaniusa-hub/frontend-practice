@@ -1,0 +1,101 @@
+/* Selectors --> *,elements, #id, .class */
+/* -- * is called universal selector -- */
+
+/* Selectors --> *, elements, #id, .class */
+/* -- * is called universal selector -- */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff8f3;
+    color: #2d1912;
+    line-height: 1.6;
+
+}
+
+.navbar {
+
+    display: flex;
+    /* places logo and nav-links side by side */
+    justify-content: space-between;
+    /*push logo left, links right */
+    align-items: center;
+    background-color: #ffffff;
+    padding: 18px 50px;
+    border-bottom: 2px solid #f4e2d8;
+
+}
+
+#brand-logo {
+
+    font-size: 28px;
+    color: #7a2e21;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    margin: 10px 20px;
+    text-decoration: none;
+    color: #2d1912;
+    margin-left: 28px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+
+
+}
+
+.nav-links a:hover {
+
+    color: #7a2e21;
+}
+
+.hero {
+    background-color: #f4e2d8;
+    text-align: center;
+    padding: 70px 20px;
+    margin-bottom: 50px;
+
+}
+
+.hero h2 {
+
+    font-size: 36 px;
+    color: #7a2e21;
+    margin-bottom: 12px;
+
+}
+
+
+
+.tagline {
+
+    font-size: 18px;
+    color: #5e4339;
+    margin-bottom: 28px;
+}
+
+
+.cta-btn {
+
+    display: inline-block;
+    background-color: #7a2e21;
+    columns: #ffffff;
+    text-decoration: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+
+}
+
+.cta-btn:hover {
+
+    background-color: #541d14;
+    transform: scale(1.05);
+}
