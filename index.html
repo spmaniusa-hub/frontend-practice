@@ -1,69 +1,103 @@
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <title>Velvet Crumb Bakery</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
-
+  <body>
     <header class="navbar">
-        <h1 id="brand-logo">Velvet Crumb</h1>
+      <h1 id="brand-logo">Velvet Crumb</h1>
 
-        <nav class="nav-links">
-            <a href="#menu">Menu</a>
-            <a href="#custom">Custom Cakes</a>
-            <a href="#order">Order Now</a>
-        </nav>
+      <nav class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#custom">Custom Cakes</a>
+        <a href="#order">Order Now</a>
+      </nav>
     </header>
 
     <section class="hero">
-        <h2>Handcrafted Cakes Baked Fresh Daily</h2>
-        <p class="tagline">
-            Rich Belgian chocolate, Madagascar vanilla, and seasonal berries.
-        </p>
-        <a href="#menu" class="cta-btn">Explore Menu</a>
+      <h2>Handcrafted Cakes Baked Fresh Daily</h2>
+      <p class="tagline">
+        Rich Belgian chocolate, Madagascar vanilla, and seasonal berries.
+      </p>
+      <a href="#menu" class="cta-btn">Explore Menu</a>
     </section>
 
     <main>
-        <!-- Anchor Target 1: #menu -->
-        <section id="menu" class="menu-container">
-            <h2>Our Signature Menu</h2>
+      <!-- Anchor Target 1: #menu -->
+      <section id="menu" class="menu-container">
+        <h2>Our Signature Menu</h2>
 
-            <div class="cake-card">
-                <h3>Belgian Truffle</h3>
-                <p>Dark chocolate ganache layered with moist cocoa sponge.</p>
-                <span class="price">$45</span>
-            </div>
+        <p class="order-summary">
+          Orders selected:
+          <span id="orderCount">0</span>
+        </p>
 
-            <div class="cake-card">
-                <h3>Strawberry Velvet</h3>
-                <p>Whipped mascarpone cream with fresh farm strawberries.</p>
-                <span class="price">$40</span>
-            </div>
+        <div class="cake-card">
+          <h3>Belgian Truffle</h3>
 
-            <div class="cake-card">
-                <h3>Salted Caramel</h3>
-                <p>Golden caramel drizzle over buttery vanilla bean cake.</p>
-                <span class="price">$42</span>
-            </div>
-        </section>
+          <p>Dark chocolate ganache layered with moist cocoa sponge.</p>
 
-        <!-- Anchor Target 2: #custom -->
-        <section id="custom" class="custom-section">
-            <h2>Custom Celebration Cakes</h2>
-            <p>Planning a birthday, wedding, or anniversary? Choose your sponge, filling, and frosting style.</p>
-        </section>
+          <span class="price">$45</span>
 
-        <!-- Anchor Target 3: #order -->
-        <section id="order" class="order-section">
-            <h2>Order Now</h2>
-            <p>Call us at (555) 234-5678 or visit our bakery daily from 8:00 AM to 8:00 PM.</p>
-        </section>
+          <button onclick="placeOrder('Belgian Truffle', 'messageBelgian')">
+            Order This Cake
+          </button>
+
+          <p id="messageBelgian"></p>
+        </div>
+
+        <div class="cake-card">
+          <h3>Strawberry Velvet</h3>
+
+          <p>Whipped mascarpone cream with fresh farm strawberries.</p>
+
+          <span class="price">$40</span>
+
+          <button
+            onclick="placeOrder('Strawberry Velvet', 'messageStrawberry')"
+          >
+            Order This Cake
+          </button>
+
+          <p id="messageStrawberry"></p>
+        </div>
+
+        <div class="cake-card">
+          <h3>Salted Caramel</h3>
+
+          <p>Golden caramel drizzle over buttery vanilla bean cake.</p>
+
+          <span class="price">$42</span>
+
+          <button onclick="placeOrder('Salted Caramel', 'messageCaramel')">
+            Order This Cake
+          </button>
+
+          <p id="messageCaramel"></p>
+        </div>
+      </section>
+      <!-- Anchor Target 2: #custom -->
+      <section id="custom" class="custom-section">
+        <h2>Custom Celebration Cakes</h2>
+        <p>
+          Planning a birthday, wedding, or anniversary? Choose your sponge,
+          filling, and frosting style.
+        </p>
+      </section>
+
+      <!-- Anchor Target 3: #order -->
+      <section id="order" class="order-section">
+        <h2>Order Now</h2>
+        <p>
+          Call us at (555) 234-5678 or visit our bakery daily from 8:00 AM to
+          8:00 PM.
+        </p>
+      </section>
     </main>
 
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
